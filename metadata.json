@@ -1,0 +1,5 @@
+{
+  "name": "Coordinate Drawing App",
+  "description": "An interactive app for middle school students to draw on a coordinate plane by inputting points.",
+  "requestFramePermissions": []
+}
